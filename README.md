@@ -10,9 +10,8 @@
     TailwindCSS 
 
 ## Links:
-     Github Link -> 
-     Project Link -> 
-    
+     Github Link -> https://github.com/kavyanimmaturi/Dashboard-Clone.git
+   
 ## How to run the Server
     npm run dev
     
